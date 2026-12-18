@@ -142,7 +142,19 @@ export const PROJECTS = [
   {
     title: "nesu",
     url: "https://github.com/anuraglol/nesu",
-    description: "a nintendo emulator written in rust.",
+    description:
+      "a nintendo entertainment system (nes) emulator written in rust.",
+  },
+  {
+    title: "rei",
+    description: "an untyped lambda calculus interpreter built in golang.",
+    url: "https://github.com/anuraglol/rei",
+  },
+  {
+    title: "ghfs",
+    description:
+      "a fuse tool that lets you mount github repos as a filesystem in userspace and browse them (linux).",
+    url: "https://github.com/anuraglol/ghfs",
   },
   {
     title: "hoshi",
